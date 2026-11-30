@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+/* Cores principais */
+:root {
+  --azul-escuro: #213f95;
+  --azul-claro: #a1e1bc;
+  --branco: #fefde7;
+  --branco-escuro: #e8e7d2;
+  --preto: #252b37;
+  --kabul: #58423e;
+}
+
+/*ScrollBar*/
+::-webkit-scrollbar {
+  width: 10px;
+  background-color: var(--azul-claro);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--laranja);
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--vermelho);
+}

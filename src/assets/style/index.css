@@ -1,0 +1,7 @@
+@import "tailwindcss";
+
+/*Seleção de texto*/
+::selection {
+  color: var(--azul-escuro);
+  background-color: var(--azul-claro);
+}

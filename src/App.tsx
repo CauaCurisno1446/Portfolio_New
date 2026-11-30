@@ -1,17 +1,26 @@
-import { useState } from "react"
-import heroImg from "./assets/hero.png"
-import reactLogo from "./assets/react.svg"
-import viteLogo from "./assets/vite.svg"
-import "./App.css"
+import "./assets/style/App.css"
+import Header from "./components/Header.tsx"
+import Hero from "./sections/Hero.tsx"
+import Sobre from "./sections/Sobre.tsx"
+import Forms from "./sections/Forms.tsx"
+import Techs from "./sections/Techs.tsx"
+import Projetos from "./sections/Projetos.tsx"
+import Skills from "./sections/Skills.tsx"
+import Roadmap from "./sections/Roadmap.tsx"
+import Certificacoes from "./sections/Certficacoes.tsx"
 
 function App() {
-  const [count, setCount] = useState(0)
-
   return (
     <>
-      <div>
-        <h1>Cauã Cursino - Portfolio</h1>
-      </div>
+      <Header />
+      <Hero />
+      <Sobre />
+      <Forms />
+      <Techs />
+      <Projetos />
+      <Skills />
+      <Roadmap />
+      <Certificacoes />
     </>
   )
 }
